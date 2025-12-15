@@ -1,31 +1,78 @@
-How to run the Blood Bank & Donor Management System Using PHP and MySQL
+# 🩸 Blood Donation Initiative
 
-1. Download the zip file
+## 📌 Project Overview
+The Blood Donation Initiative is a web-based platform designed to **connect blood donors with recipients**.  
+The goal of this project is to **promote voluntary blood donation**, making it easier for donors to register and recipients to find blood in emergency situations.
 
-2. Extract the file and copy bbdms folder
+---
 
-3.Paste inside root directory(for xampp xampp/htdocs, for wamp wamp/www, for lamp var/www/HTML)
+## 🎯 Objectives
+- Create an easy-to-use platform for blood donation
+- Allow users to register as donors
+- Enable recipients to search for available blood types
+- Raise awareness about the importance of blood donation
 
-4.Open PHPMyAdmin (http://localhost/phpmyadmin)
+---
 
-5. Create a bbdms with the name bbdms
+## 🛠️ Technologies Used
+- HTML  
+- CSS  
+- JavaScript  
+- Bootstrap
+- PHP
 
-6. Import bbdms.sql file(given inside the zip package in the SQL file folder)
+---
 
-7. Run the script http://localhost/bbdms
+## ✨ Features
+- Donor registration form
+- Recipient search by blood type and location
+- Display of available donors
+- Simple and responsive design
+- Educational information about blood donation
+
+---
+
+## 📂 Project Structure
+- `index.html` – Main landing page  
+- `register.html` – Donor registration page  
+- `search.html` – Search page for recipients  
+- `css/` – Stylesheets  
+- `js/` – JavaScript functionality  
+- `images/` – Images and icons  
+
+*(Adjust based on your actual project structure)*
+
+---
+
+## 🚀 How to Run
+1. Clone or download the repository
+2. Open the project folder
+3. Open `index.html` in any web browser
 
 **************************Admin Credential***********************
 Username: admin
 Password: Test@123
 
-**************************Donor Credential**********************
-Username: amitk@gmail.com
-Password: Test@123
-Or Register a new user.
+---
+
+## 📚 Learning Outcomes
+- Gained experience building a user-friendly web platform
+- Learned how to structure a small web project
+- Practiced Git and GitHub version control
+
+---
+
+## 👤 Author
+**Diwash Adhikari**
+
+---
+
+## 📄 License
+This project is created for **educational purposes**.
 
 
-Ram Sharma ram@gmail.com 9876543210 ram12345 Kathmandu
-Krish KC krish@gmail.com 9801234567 12345krish Morang
-Sudeshna Poudel sudeshna@gmail.com 9856412307 12sudeshna345 Kailali
-Divya Kharel divya@gamil.com 9856231470 1divya2345 Pyuthan
-Grishma Dangol grishma@gmail.com 9874562135 5grishma1234 Ramechhap
+
+
+
+
+
